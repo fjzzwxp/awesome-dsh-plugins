@@ -1,0 +1,5 @@
+url: "https://github.com/gluztm/dsh-chief"
+name: "gluztm/dsh-chief"
+category: dev
+description:
+  en: "蹲在 DeepSeek Harness 旁的小助手：普通窗口不打扰，支持音箱告警与唤醒遥控、6 通道手机传呼、主题多端同步与执行前安全拦截。 A quiet sidekick beside DeepSeek Harness with Voice Chief alerts, 6-channel mobile pager, Theme Studio sync & pre-execute guardrails."

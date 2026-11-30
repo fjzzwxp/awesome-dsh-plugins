@@ -1,5 +1,0 @@
-url: "https://github.com/Ultroncn/dsh-archived-chats"
-name: "Ultroncn/dsh-archived-chats"
-category: session
-description:
-  en: "Archive Management adds conversation search, organization and backups to DeepSeek Harness. Find a past solution, preview its context, archive by workspace, or save a ZIP before deleting a chat. Supports DeepSeek Harness >=0.1.0-rc.7 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3."

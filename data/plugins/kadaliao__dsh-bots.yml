@@ -1,0 +1,5 @@
+url: "https://github.com/kadaliao/dsh-bots"
+name: "kadaliao/dsh-bots"
+category: model
+description:
+  en: "Bots for DeepSeek Harness: Grok-style bot teams, each bot with its own persona, model, skills and memory, and a dispatcher that hands out the work."

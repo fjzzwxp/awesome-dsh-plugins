@@ -1,0 +1,5 @@
+url: "https://github.com/killher1/dsh-claude-preset"
+name: "killher1/dsh-claude-preset"
+category: model
+description:
+  en: "A DeepSeek Harness (dsh) plugin."

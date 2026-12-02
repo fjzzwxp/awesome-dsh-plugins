@@ -1,0 +1,5 @@
+url: "https://github.com/bekov001/dsh-android"
+name: "bekov001/dsh-android"
+category: session
+description:
+  en: "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose."

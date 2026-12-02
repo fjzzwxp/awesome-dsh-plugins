@@ -1,0 +1,5 @@
+url: "https://github.com/Dushiqi1987/dsh-sweeper"
+name: "Dushiqi1987/dsh-sweeper"
+category: tools
+description:
+  en: "DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only by default, everything removable is restorable."

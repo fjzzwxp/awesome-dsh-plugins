@@ -1,0 +1,5 @@
+url: "https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts"
+name: "ppy-web/dsh-plugin-xiaomi-mimo-tts"
+category: voice
+description:
+  en: "音色工坊 · 给 DSH 换副百变好嗓子！支持小米 MiMo / 豆包 / Breeze / DeepSeek / 本地 MOSS 10+ 语音引擎，流式朗读、实时字幕响应球、多角色录音棚 (/director 有声剧) 及桌宠/听书/QQ Bot/AI Passport 联动."

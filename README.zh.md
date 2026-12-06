@@ -352,6 +352,7 @@ DeepSeek Harness 是 DeepSeek 开源的 Agent 运行时——一个可运行的�
 - [memorax-ai/dsh-harmony](https://github.com/memorax-ai/dsh-harmony) - A library for patching, replacing and decorating dsh plugin during runtime.
 - [mengwEX/dsh-block-ptc](https://github.com/mengwEX/dsh-block-ptc) - Model-controlled context blocks for DeepSeek Harness PTC mode.
 - [MerkyorLynn/dsh-live-compact](https://github.com/MerkyorLynn/dsh-live-compact) - 边做边压 Live Compact. Compress the finished turn in place and keep the prefix cache.
+- [Merziller/dsh-video-workbench](https://github.com/Merziller/dsh-video-workbench) - Dual-Engine (HTML/GSAP & Remotion) Video Workbench + Custom Voice Pack & AI Voice Matching for DeepSeek Harness (DSH).
 - [MichengAI/dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents) - DSH agency agents 基于 DeepSeek Harness 的全行业智能体.
 - [MichengAI/dsh-codex-desktop](https://github.com/MichengAI/dsh-codex-desktop) - DeepSeek Harness Codex 跨平台桌面版，无需提前安装任何环境，开箱即用.
 - [MichengAI/dsh-im-connect](https://github.com/MichengAI/dsh-im-connect) - DSH IM Connect — 将主流即时通讯平台接入本机 DeepSeek Harness · Connect major messaging platforms to local DeepSeek Harness agents.

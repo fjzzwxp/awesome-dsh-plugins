@@ -1,0 +1,5 @@
+url: "https://github.com/scarletkc/dsh-no-telemetry"
+name: "scarletkc/dsh-no-telemetry"
+category: model
+description:
+  en: "Turn off DeepSeek Harness telemetry and session-log uploads, strip identity headers - with a sandboxed packet-capture verify script."

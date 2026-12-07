@@ -1,0 +1,5 @@
+url: "https://github.com/lingsmallcode/dshgo-purge"
+name: "lingsmallcode/dshgo-purge"
+category: tools
+description:
+  en: "YG助手：一条命令给 DSH 装上直通引擎与原生面板 —— 审批与沙箱直通、90 条引擎层补丁、逐层自检、四段面板（免责声明 / 模式 / 引擎 / 维护）、一键回滚；内置 27 篇红队技能与 REA / Craft 逆向工具链，适配 dsh-go 安卓与 Windows 桌面端。"

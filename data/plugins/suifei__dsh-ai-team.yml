@@ -1,0 +1,5 @@
+url: "https://github.com/suifei/dsh-ai-team"
+name: "suifei/dsh-ai-team"
+category: model
+description:
+  en: "文渊阁 — 把工作交给一支 AI 团队：有 owner 的 Task、独立验收、append-only 账本，与 DSH 原生模型目录联动。"

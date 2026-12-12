@@ -1,0 +1,5 @@
+url: "https://github.com/aureth-labs/dsh-aurabot"
+name: "aureth-labs/dsh-aurabot"
+category: session
+description:
+  en: "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。"

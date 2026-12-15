@@ -1,0 +1,5 @@
+url: "https://github.com/drscrewdriver/dsh-prime-memory"
+name: "drscrewdriver/dsh-prime-memory"
+category: model
+description:
+  en: "A DeepSeek Harness (dsh) plugin."

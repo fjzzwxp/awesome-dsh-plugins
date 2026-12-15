@@ -1,0 +1,5 @@
+url: "https://github.com/angel291592/dsh-submodel"
+name: "angel291592/dsh-submodel"
+category: model
+description:
+  en: "DeepSeek Harness (DSH) plugin for subagent model routing, ordered provider failover, and task-specific specialists. 多套餐备选，按特长派活。"

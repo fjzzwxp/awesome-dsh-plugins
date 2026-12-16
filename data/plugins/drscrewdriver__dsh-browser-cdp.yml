@@ -1,0 +1,5 @@
+url: "https://github.com/drscrewdriver/dsh-browser-cdp"
+name: "drscrewdriver/dsh-browser-cdp"
+category: tools
+description:
+  en: "多环境支持DSH 浏览器插件：让 Agent 通过 CDP 接入真实 Chrome edge ego-lite browser tabbit —— 远程目标序列与激活、实时视频/截图回传、登录导入。Remote-CDP agent browser for DeepSeek Harness."

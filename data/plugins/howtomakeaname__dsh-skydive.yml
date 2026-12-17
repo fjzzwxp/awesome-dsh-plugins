@@ -1,0 +1,5 @@
+url: "https://github.com/howtomakeaname/dsh-skydive"
+name: "howtomakeaname/dsh-skydive"
+category: tools
+description:
+  en: "DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window."

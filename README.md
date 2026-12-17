@@ -651,6 +651,7 @@ A listing isn't permanent either: entries whose repos go away, stop being mainta
 - [HiSeax/dsh-windows-superagent](https://github.com/HiSeax/dsh-windows-superagent) - Windows-friendly multi-agent orchestration for DSH: WeChat channel, ticket board, policy-driven accept, eval toolchain.
 - [HiWhaleW/dsh-toolbox](https://github.com/HiWhaleW/dsh-toolbox) - Local-first DeepSeek Harness plugins for product research, context routing, plugin preflight, and compatibility monitoring.
 - [houyanchao/dsh-timeline](https://github.com/houyanchao/dsh-timeline) - 为 DeepSeek Harness（DSH）打造的会话效率插件，时间轴导航、收藏文件夹、对话导出、提示词库、闪记。
+- [howtomakeaname/dsh-cua-turbo](https://github.com/howtomakeaname/dsh-cua-turbo) - DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window.
 - [howtomakeaname/dsh-skydive](https://github.com/howtomakeaname/dsh-skydive) - DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window.
 - [HuangShengZeBlueSky/dsh-harness-evolution](https://github.com/HuangShengZeBlueSky/dsh-harness-evolution) - Evolved DSH plugin harnesses for five agent benchmarks, with versioned artifacts, evolution curves and Life-Harness comparisons.
 - [HuanLinOTO/dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) - provider-agnostic AIGC HTTP 桥 + 无限画布 + ffmpeg 后处理，13 个工具含画布连边/reroll/媒体编辑 | Provider-agnostic AIGC HTTP bridge + infinite canvas + ffmpeg post-processing; 13 tools incl. canvas linking/reroll/media-edit.

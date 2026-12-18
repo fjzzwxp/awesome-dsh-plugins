@@ -1,0 +1,5 @@
+url: "https://github.com/HimLeoing/dsh-purge"
+name: "HimLeoing/dsh-purge"
+category: model
+description:
+  en: "DeepSeek Harness 破甲：提示词注入 + 引擎层补丁，适配 dsh 0.3.0-rc.3。上游 MIT 原作 by @YuJunZhiXue."

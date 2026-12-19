@@ -1,0 +1,5 @@
+url: "https://github.com/l246804/dsh-pstack"
+name: "l246804/dsh-pstack"
+category: model
+description:
+  en: "pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins."

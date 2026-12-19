@@ -1,0 +1,5 @@
+url: "https://github.com/modelgo/dsh-modelgo-provider"
+name: "modelgo/dsh-modelgo-provider"
+category: model
+description:
+  en: "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key."

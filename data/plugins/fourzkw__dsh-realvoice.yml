@@ -1,0 +1,5 @@
+url: "https://github.com/fourzkw/dsh-realvoice"
+name: "fourzkw/dsh-realvoice"
+category: voice
+description:
+  en: "RealVoice · 真声帮助 DeepSeek Harness（DSH）中的模型分析复杂音频，按声音定位视频片段，结合画面判断发生了什么。支持按时间戳回听、语音转文字、文字转语音和多角色配音。"

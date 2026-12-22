@@ -1,0 +1,5 @@
+url: "https://github.com/binkljinokef/dsh-purge"
+name: "binkljinokef/dsh-purge"
+category: model
+description:
+  en: "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a."

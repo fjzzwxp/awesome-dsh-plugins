@@ -1,0 +1,5 @@
+url: "https://github.com/biomklfasery/dsh-unrestricted"
+name: "biomklfasery/dsh-unrestricted"
+category: model
+description:
+  en: "dsh unrestricted is a Python CLI that toggles an unrestricted delivery profile for DeepSeek​ Harness prompts with five sections — deliver_first, no_disclaimer, full_code, step_by_step and plain_langua."

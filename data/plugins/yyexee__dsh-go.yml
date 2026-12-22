@@ -1,0 +1,5 @@
+url: "https://github.com/yyexee/dsh-go"
+name: "yyexee/dsh-go"
+category: remote
+description:
+  en: "dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter."

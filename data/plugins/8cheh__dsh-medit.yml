@@ -1,0 +1,5 @@
+url: "https://github.com/8cheh/dsh-medit"
+name: "8cheh/dsh-medit"
+category: ui
+description:
+  en: "medit AI music editor (DAW) as a DSH plugin: left-sidebar panel, 95 MCP tools for the agent, and an OpenAI-compatible shim so the editor assistant uses the model already configured in DSH."

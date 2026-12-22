@@ -1,0 +1,5 @@
+url: "https://github.com/vharness/veriDSH"
+name: "vharness/veriDSH"
+category: model
+description:
+  en: "Formally Verified DeepSeek Harness."

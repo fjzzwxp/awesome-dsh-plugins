@@ -1,0 +1,6 @@
+url: https://github.com/OakcoderX/solopup-memory
+name: OakcoderX/solopup-memory
+category: memory
+description:
+  en: Source-linked project text memory for DSH that recalls current agreements, exceptions and correction history across sessions.
+  zh: 面向 DSH 的可追溯来源的跨会话项目文字记忆，保留现行约定、例外规则及修订历史。

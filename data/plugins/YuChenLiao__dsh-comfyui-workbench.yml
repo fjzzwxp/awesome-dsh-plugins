@@ -1,0 +1,5 @@
+url: "https://github.com/YuChenLiao/dsh-comfyui-workbench"
+name: "YuChenLiao/dsh-comfyui-workbench"
+category: model
+description:
+  en: "MCP server & workbench for ComfyUI (Local + Comfy Cloud / RunningHub) — workflow auto-inference, batch sweep, assets & materials."

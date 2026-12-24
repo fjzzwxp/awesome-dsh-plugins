@@ -1,0 +1,5 @@
+url: "https://github.com/ParsonByte/dsh-damping"
+name: "ParsonByte/dsh-damping"
+category: ui
+description:
+  en: "DamPing (星澜) is a DeepSeek Harness UI and context workbench plugin with model and reasoning controls, agent teamwork, prompt optimization, automatic context compaction, custom backgrounds, and local usage/context/team dashboards."

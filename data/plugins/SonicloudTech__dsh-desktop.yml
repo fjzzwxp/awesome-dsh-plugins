@@ -1,0 +1,5 @@
+url: "https://github.com/SonicloudTech/dsh-desktop"
+name: "SonicloudTech/dsh-desktop"
+category: model
+description:
+  en: "DSH Mouse（DSH 鼠标）· 声云语音鼠标配套桌面客户端：语音打字、语音翻译、AI 智能体。基于开源 DeepSeek Harness（MIT）的产品分支快照，与 DeepSeek 官方无关。DSH Mouse 支持windows和mac系统，mac仅支持M系列。"

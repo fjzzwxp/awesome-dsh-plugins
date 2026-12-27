@@ -1,0 +1,5 @@
+url: "https://github.com/stadrape/dsh-my-message-outline"
+name: "stadrape/dsh-my-message-outline"
+category: tools
+description:
+  en: "DeepSeek Harness（DSH）社区插件：在右侧栏只列自己发过的消息，带图片缩略图，可展开全文，点击跳回原文。"

@@ -1,0 +1,5 @@
+url: "https://github.com/anfreshman/dsh-skydive"
+name: "anfreshman/dsh-skydive"
+category: voice
+description:
+  en: "⚡ Ultra-fast Skydive-style Windows desktop computer-use & transparent voice pet plugin for DeepSeek Harness (thinking OFF, streaming micro-actions, 20ms VAD barge-in, <1ms safety brake)."

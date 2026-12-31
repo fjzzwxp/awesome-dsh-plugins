@@ -20,6 +20,8 @@ const items = ordered.map(({ e, pinned }) => ({
   url: e.url,
   category: e.category,
   desc: e.description.zh ?? e.description.en,
+  // Keep the translated card searchable in English without duplicating English-only entries.
+  descEn: e.description.zh ? e.description.en : undefined,
   stars: stars[repoKey(e.url)] ?? 0,
   pinned,
 }))
@@ -33,7 +35,7 @@ const meta = used.map((id) => ({
   emoji: CAT_EMOJI[id],
 }))
 
-const dataJson = JSON.stringify(items)
+const dataJson = JSON.stringify(items).replaceAll('<', '\\u003c')
 const metaJson = JSON.stringify(meta)
 
 const html = `<!doctype html>
@@ -90,6 +92,7 @@ const html = `<!doctype html>
 <script id="data" type="application/json">${dataJson}</script>
 <script>
   const data = JSON.parse(document.getElementById('data').textContent);
+  for (const d of data) d.search = [d.name, d.desc, d.descEn].filter(Boolean).join(' ').toLowerCase();
   const meta = JSON.parse(document.getElementById('meta').textContent);
   const app = document.getElementById('app');
   const totalEl = document.getElementById('total');
@@ -100,7 +103,7 @@ const html = `<!doctype html>
     app.innerHTML = '';
     let total = 0;
     for (const c of meta) {
-      const items = data.filter(d => d.category === c.id && (!f || (d.name + ' ' + d.desc).toLowerCase().includes(f)));
+      const items = data.filter(d => d.category === c.id && (!f || d.search.includes(f)));
       if (!items.length) continue;
       total += items.length;
       const sec = document.createElement('section'); sec.className = 'cat';
